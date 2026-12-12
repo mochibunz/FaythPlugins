@@ -1,0 +1,22 @@
+[
+  {
+    "Author": "Fayth",
+    "Name": "Fayth Penumbra Bridge",
+    "InternalName": "FaythBridge",
+    "AssemblyVersion": "0.4.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "Registers newly generated idle mods from the local desktop application.",
+    "Punchline": "Register generated idle mods.",
+    "Tags": [
+      "animation",
+      "penumbra"
+    ],
+    "RepoUrl": "https://github.com/mochibunz/FaythPlugins",
+    "DownloadLinkInstall": "https://github.com/mochibunz/FaythPlugins/releases/download/v0.4.0.0/FaythBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/mochibunz/FaythPlugins/releases/download/v0.4.0.0/FaythBridge.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": "1797033600"
+  }
+]
